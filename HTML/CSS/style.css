@@ -204,6 +204,53 @@ h3 {
   letter-spacing: 1px;
 }
 
+.modal {
+  display: flex;
+  position: fixed;
+  inset: 0;
+  background: rgba(14, 12, 11, 0.7);
+  justify-content: center;
+  align-items: center;
+  z-index: 99999;
+}
+
+.modal-conteudo {
+  background: #fff8ed;
+  color: #420906;
+  width: 80%;
+  max-width: 450px;
+  padding: 35px;
+  border-radius: 18px;
+  text-align: center;
+  position: relative;
+}
+
+.modal-conteudo h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 2vw;
+}
+
+.modal-conteudo p {
+  font-size: 0.9rem;
+}
+
+.botoes {
+  display: flex;
+  justify-content: center;
+  margin-top: 2vw;
+}
+
+.modal-conteudo button {
+  background: #420906;
+  color: #fff8ed;
+  margin: 8px;
+  padding: 1vw 2vw;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+
 @media (min-width: 768px) {
   #banner {
     min-height: auto;

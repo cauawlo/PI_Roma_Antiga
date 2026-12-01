@@ -8,6 +8,7 @@
 
     <link rel="stylesheet" href="HTML/CSS/reset.css" />
     <link rel="stylesheet" href="HTML/CSS/style.css" />
+    <script src="HTML/CSS/JS/quiz.js"></script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -128,6 +129,25 @@
             <a href="HTML/fontes.html">CONFERIR</a>
           </li>
         </ul>
+      </section>
+
+      <button onclick="abrirModal()">Conheça nosso site</button>
+
+      <section id="modal" class="modal">
+        <div class="modal-conteudo">
+
+          <h2>Você deseja conhecer nosso site?</h2>
+
+          <p>
+            Conheça mais sobre o comércio e a circulação de tecnologias na Roma
+            Antiga!
+          </p>
+
+          <div class="botoes">
+            <button onclick="fecharModal()">Sim</button>
+            <button onclick="irParaOutroSite()">Não</button>
+          </div>
+        </div>
       </section>
     </main>
 

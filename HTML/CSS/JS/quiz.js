@@ -183,3 +183,14 @@ document.getElementById("reiniciar").onclick = function () {
 };
 
 mostrarPergunta();
+
+/*==*/
+
+
+function fecharModal() {
+  document.getElementById("modal").style.display = "none";
+}
+
+function irParaOutroSite() {
+  window.location.href = "https://www.google.com";
+}
